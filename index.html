@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+
+
+    <div class="weather-card">
+        <h2>Ob-havo Ma'lumoti</h2>
+
+        <div class="input-group">
+            <!-- Faqat viloyatni tanlash -->
+            <select id="regionSelect">
+                <option value="" disabled selected>Viloyatni tanlang</option>
+                <option value="Tashkent">Toshkent</option>
+                <option value="Andijon">Andijon</option>
+                <option value="Bukhara">Buxoro</option>
+                <option value="Fergana">Farg'ona</option>
+                <option value="Jizzax">Jizzax</option>
+                <option value="Namangan">Namangan</option>
+                <option value="Navoiy">Navoiy</option>
+                <option value="Qarshi">Qashqadaryo</option>
+                <option value="Samarkand">Samarqand</option>
+                <option value="Guliston">Sirdaryo</option>
+                <option value="Termez">Surxondaryo</option>
+                <option value="Urgench">Xorazm</option>
+                <option value="Nukus">Qoraqalpog'iston</option>
+            </select>
+
+            <button id="fetchWeather">Ma'lumotni olish</button>
+        </div>
+
+        <div id="weatherResult">Viloyatni tanlang va tugmani bosing...</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
